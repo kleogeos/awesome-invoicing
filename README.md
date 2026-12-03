@@ -33,6 +33,7 @@
 * [Chaser](https://chaserhq.com) - Automated invoice chasing for late payments.
 * [Paystand](https://paystand.com) - Zero-fee receivables platform.
 * [Tesorio](https://tesorio.com) - AR automation with cash forecasting.
+* [Relance claire](https://payeatemps.com/) - Unpaid invoice reminders for French-speaking SMEs, sent from your own email address until the invoice is paid.
 
 ## Time Tracking → Invoice
 *Bill clients straight from tracked time.*
